@@ -7,13 +7,13 @@ function MovieCard({ movie }) {
   const year = movie.release_date ? movie.release_date.slice(0, 4) : "—";
 
   return (
-    <div className="bg-gray-800 rounded-lg overflow-hidden relative">
+    <div className="bg-gray-800 rounded-lg overflow-hidden relative group transition duration-300 hover:scale-105 hover:z-10 hover:shadow-2xl hover:shadow-black/60">
       <Link to={`/pelicula/${movie.id}`}>
         {movie.poster_path ? (
           <img
             src={IMG + movie.poster_path}
             alt={movie.title}
-            className="w-full aspect-[2/3] object-cover"
+            className="w-full aspect-[2/3] object-cover transition duration-500 group-hover:scale-110"
           />
         ) : (
           <div className="w-full aspect-[2/3] bg-gray-700 flex items-center justify-center text-gray-400">
