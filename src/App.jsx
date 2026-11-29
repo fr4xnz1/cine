@@ -1,3 +1,4 @@
+import Splash from "./components/Splash";
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
@@ -10,6 +11,7 @@ import NotFound from "./pages/NotFound";
 function App() {
   return (
     <div className="min-h-screen bg-gray-900 text-white">
+      <Splash />
       <Navbar />
       <main className="p-6">
         <Routes>

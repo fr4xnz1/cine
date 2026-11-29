@@ -23,3 +23,34 @@
     animation: none;
   }
 }
+@keyframes splashIn {
+  from { opacity: 0; transform: scale(0.85); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes loadBar {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+
+.anim-splash {
+  animation: splashIn 0.8s ease-out both;
+}
+
+.anim-bar {
+  animation: loadBar 2s ease-in-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-splash {
+    animation: none;
+  }
+  .anim-bar {
+    animation: none;
+    width: 100%;
+  }
+}
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #475569 transparent;
+}
